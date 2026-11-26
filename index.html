@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dove Female Roll On | Campaign Dashboard</title>
+<style>
+:root{--ink:#0E0E1A;--purple:#6B4C9A;--deep:#4E3177;--green:#0F8A3D;--grey:#6B6B78;--panel:#F7F7F7;--rule:#E4E1EA;--pale:#E5DCF5;--bright:#22E05A;--lav:#C9BEDD}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font-family:"Roc Grotesk Medium",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;font-size:15px;line-height:1.55}
+.band{background:var(--ink) url(assets/header-bg.png) center/cover;color:#fff;padding:32px 24px 0;position:relative;overflow:hidden}
+.band:after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:var(--bright)}
+.band:before{content:"";position:absolute;right:90px;top:120px;width:130px;height:130px;border-radius:50%;background:var(--purple)}
+.wrap{max-width:1080px;margin:0 auto;position:relative;z-index:1}
+.logo{height:42px;display:block;margin-bottom:26px}
+.eyebrow{font-family:"Roc Grotesk Condensed ExtraBold","Arial Narrow",system-ui,sans-serif;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--bright);font-weight:700}
+.eyebrow.p{color:var(--purple)}
+h1{font-family:"Roc Grotesk Black",system-ui,sans-serif;font-weight:900;font-size:clamp(28px,5vw,40px);margin:6px 0 4px;line-height:1.1}
+.sub{color:var(--lav);margin:0 0 26px}
+.tabs{display:flex;gap:4px}
+.tab{background:transparent;border:0;color:var(--lav);font:inherit;font-weight:700;padding:12px 20px;border-radius:10px 10px 0 0;cursor:pointer}
+.tab[aria-selected=true]{background:#fff;color:var(--deep)}
+main{max-width:1080px;margin:0 auto;padding:30px 24px 8px}
+.view[hidden]{display:none}
+section{margin:0 0 38px}
+h2{font-family:"Roc Grotesk ExtraBold",system-ui,sans-serif;font-weight:800;font-size:20px;margin:4px 0 14px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.tile{background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:18px}
+.tile .v{font-family:"Roc Grotesk Black",system-ui,sans-serif;font-weight:900;font-size:30px;line-height:1.1;color:var(--deep)}
+.tile .l{color:var(--grey);font-size:13px;margin-top:4px}
+.tile .d{font-size:12px;color:var(--green);margin-top:8px;font-weight:700}
+.panel{background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:20px 22px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.panel h3{margin:0 0 2px;font-size:16px;font-family:"Roc Grotesk ExtraBold",system-ui,sans-serif;font-weight:800}
+.cap{margin:0 0 12px;color:var(--grey);font-size:13px}
+svg{width:100%;height:auto;display:block}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:10px 12px;text-align:right;border-bottom:1px solid var(--rule);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--grey);font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.scroll{overflow-x:auto}
+.summary{border-left:5px solid var(--green)}
+.summary h3{color:var(--deep);font-size:17px;margin-bottom:8px}
+.summary ul{margin:0 0 12px;padding-left:20px}
+.summary li{margin:4px 0}
+.summary .since{margin:0;padding-top:12px;border-top:1px solid var(--rule)}
+details{margin-top:12px}
+summary{cursor:pointer;color:var(--purple);font-weight:700}
+details .panel{margin-top:12px}
+.bar{display:flex;align-items:center;gap:10px;margin:9px 0;font-size:14px}
+.bar .lab{flex:0 0 42%}
+.bar .track{flex:1;background:var(--pale);border-radius:6px;height:14px;overflow:hidden}
+.bar .fill{display:block;height:100%;background:var(--purple);border-radius:6px}
+.bar .n{flex:0 0 92px;text-align:right;color:var(--grey);font-size:13px}
+.bar.top .fill{background:var(--green)}
+.qnote{font-size:12px;color:var(--grey);font-style:italic;margin:10px 0 0}
+footer{max-width:1080px;margin:0 auto;padding:18px 24px 30px;color:var(--grey);font-size:12px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+@media(max-width:600px){.bar .lab{flex-basis:38%}.bar .n{flex-basis:80px}}
+</style></head><body>
+<header class="band"><div class="wrap">
+<img class="logo" src="assets/berelo-logo.png" alt="Berelo">
+<div class="eyebrow">Campaign dashboard</div>
+<h1 id="title"></h1>
+<p class="sub" id="upd"></p>
+<div class="tabs" role="tablist">
+<button class="tab" role="tab" aria-selected="true" data-v="perf">Performance</button>
+<button class="tab" role="tab" aria-selected="false" data-v="survey">Survey</button>
+</div>
+</div></header>
+<main>
+<div class="view" id="perf">
+<section><div class="eyebrow p">Latest numbers</div><h2>Where we are today</h2><div class="tiles" id="tiles"></div></section>
+<section><div class="eyebrow p">Latest report</div><h2>Summary</h2><div id="summary"></div></section>
+<section><div class="eyebrow p">Over time</div><h2>How it has moved</h2><div class="grid2" id="charts"></div></section>
+<section><div class="eyebrow p">Sign ups</div><h2>Members joining each day</h2><div class="panel" id="joins"></div></section>
+<section><div class="eyebrow p">Report history</div><h2>Every report</h2><div class="panel scroll"><table id="tbl"></table></div></section>
+</div>
+<div class="view" id="survey" hidden>
+<section><div class="eyebrow p">Survey</div><h2>What members told us</h2><p class="cap" id="sasof"></p><div class="tiles" id="stiles"></div></section>
+<section><div class="eyebrow p">Every question</div><h2>Answers by question</h2><div class="grid2" id="sq"></div></section>
+</div>
+</main>
+<footer><span id="foot"></span><span>Aggregate numbers only</span></footer>
+<script src="data.js"></script>
+<script>
+const D=window.DASHBOARD_DATA,H=D.history;
+const f=n=>Math.round(n).toLocaleString("en-US");
+const p1=v=>v.toFixed(1)+"%";
+const pct=(a,b)=>b?(a/b*100):0;
+const rows=H.map(r=>({...r,ir:pct(r.issued,r.members),rr:pct(r.redeemed,r.issued)}));
+const L=rows[rows.length-1],P=rows[rows.length-2];
+const $=id=>document.getElementById(id);
+$("title").textContent=D.campaign;
+$("upd").textContent="Last updated "+D.lastUpdated;
+$("foot").textContent="Berelo | "+D.campaign+" | Confidential";
+document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{
+ document.querySelectorAll(".tab").forEach(x=>x.setAttribute("aria-selected",x===b));
+ document.querySelectorAll(".view").forEach(v=>v.hidden=v.id!==b.dataset.v)});
+const ch=(a,b)=>(a-b>=0?"+":"")+f(a-b)+" since "+P.date;
+$("tiles").innerHTML=[
+ ["Members",f(L.members),ch(L.members,P.members)],
+ ["Coupons issued",f(L.issued),ch(L.issued,P.issued)],
+ ["Redeemed",f(L.redeemed),ch(L.redeemed,P.redeemed)],
+ ["Issue rate",p1(L.ir),"of members got a coupon"],
+ ["Redemption rate",p1(L.rr),"of issued coupons redeemed"]
+].map(t=>`<div class="tile"><div class="v">${t[1]}</div><div class="l">${t[0]}</div><div class="d">${t[2]}</div></div>`).join("");
+const sumHTML=s=>`<div class="panel summary"><h3>${s.heading}</h3><ul>${s.points.map(p=>`<li>${p}</li>`).join("")}</ul><p class="since">${s.since}</p></div>`;
+const S=D.summaries||[];
+$("summary").innerHTML=S.length?sumHTML(S[0])+(S.length>1?`<details><summary>Earlier reports</summary>${S.slice(1).map(s=>`<div class="eyebrow p" style="margin-top:14px">${s.date}</div>`+sumHTML(s)).join("")}</details>`:""):"";
+function line(key,color,fmt,title,cap){
+ const w=480,h=230,pl=52,pr=20,pt=24,pb=32,vals=rows.map(r=>r[key]);
+ let mn=Math.min(...vals),mx=Math.max(...vals);const pad=(mx-mn)*.25||mx*.1;mn=Math.max(0,mn-pad);mx+=pad;
+ const x=i=>pl+(rows.length>1?i*(w-pl-pr)/(rows.length-1):(w-pl-pr)/2);
+ const y=v=>pt+(h-pt-pb)*(1-(v-mn)/(mx-mn));
+ let s=`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${title}">`;
+ for(let k=0;k<4;k++){const v=mn+(mx-mn)*k/3,yy=y(v);s+=`<line x1="${pl}" x2="${w-pr}" y1="${yy}" y2="${yy}" stroke="#E4E1EA"/><text x="${pl-8}" y="${yy+4}" font-size="12" fill="#6B6B78" text-anchor="end">${fmt(v)}</text>`}
+ s+=`<polyline fill="none" stroke="${color}" stroke-width="3" stroke-linejoin="round" points="${rows.map((r,i)=>x(i)+","+y(r[key])).join(" ")}"/>`;
+ rows.forEach((r,i)=>{s+=`<circle cx="${x(i)}" cy="${y(r[key])}" r="5" fill="${color}"/><text x="${x(i)}" y="${y(r[key])-11}" font-size="12" font-weight="700" fill="#0E0E1A" text-anchor="middle">${fmt(r[key])}</text><text x="${x(i)}" y="${h-8}" font-size="12" fill="#6B6B78" text-anchor="middle">${r.date}</text>`});
+ return `<div class="panel"><h3>${title}</h3><p class="cap">${cap}</p>${s}</svg></div>`}
+$("charts").innerHTML=
+ line("members","#6B4C9A",f,"Members","People who joined")+
+ line("issued","#0F8A3D",f,"Coupons issued","Members who got their coupon")+
+ line("redeemed","#4E3177",f,"Redeemed","Coupons used in store")+
+ line("rr","#0F8A3D",p1,"Redemption rate","Redeemed as a share of issued");
+(function(){const J=D.joins||[];if(!J.length)return;
+ const w=960,h=240,pl=44,pr=10,pt=16,pb=40,mx=Math.max(...J.map(j=>j.count)),bw=(w-pl-pr)/J.length;
+ let s=`<p class="cap">New members per day, from the member report. The spikes show when paid media was running.</p><svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Members joining each day">`;
+ [0,.5,1].forEach(k=>{const yy=pt+(h-pt-pb)*(1-k);s+=`<line x1="${pl}" x2="${w-pr}" y1="${yy}" y2="${yy}" stroke="#E4E1EA"/><text x="${pl-6}" y="${yy+4}" font-size="12" fill="#6B6B78" text-anchor="end">${f(mx*k)}</text>`});
+ J.forEach((j,i)=>{const bh=(h-pt-pb)*j.count/mx,xx=pl+i*bw;s+=`<rect x="${xx+2}" y="${h-pb-bh}" width="${bw-4}" height="${bh}" rx="3" fill="#6B4C9A"><title>${j.date}: ${f(j.count)}</title></rect>`;
+  if(i%3===0)s+=`<text x="${xx+bw/2}" y="${h-pb+18}" font-size="11" fill="#6B6B78" text-anchor="middle">${j.date}</text>`});
+ $("joins").innerHTML=s+"</svg>"})();
+$("tbl").innerHTML="<tr><th>Report</th><th>Members</th><th>Issued</th><th>Redeemed</th><th>Issue rate</th><th>Redemption rate</th></tr>"+rows.slice().reverse().map(r=>`<tr><td>${r.date}</td><td>${f(r.members)}</td><td>${f(r.issued)}</td><td>${f(r.redeemed)}</td><td>${p1(r.ir)}</td><td>${p1(r.rr)}</td></tr>`).join("");
+// Survey tab
+const Q=D.survey||[];
+const share=(q,label)=>{const a=q.answers.find(x=>x.label===label),t=q.answers.reduce((s,x)=>s+x.count,0);return a&&t?Math.round(a.count/t*100)+"%":"-"};
+const byStart=s=>Q.find(q=>q.question.startsWith(s));
+$("sasof").textContent=`From the member report of ${D.surveyAsOf}. ${f(D.surveyResponses)} of ${f(D.surveyMembers)} members answered the survey.`;
+$("stiles").innerHTML=[
+ [f(D.surveyResponses),"Survey responses",p1(pct(D.surveyResponses,D.surveyMembers))+" of members"],
+ [share(byStart("Which deodorant brand"),"Already a Dove user"),"Already Dove users","before this campaign"],
+ [share(byStart("Did it keep"),"Yes, all day"),"Felt fresh all day","after using it"],
+ [share(byStart("How did it feel"),"Soft and comfortable"),"Skin felt soft","and comfortable"],
+ [share(byStart("Would you buy"),"Definitely"),"Will definitely buy again","Dove roll on"]
+].map(t=>`<div class="tile"><div class="v">${t[0]}</div><div class="l">${t[1]}</div><div class="d">${t[2]}</div></div>`).join("");
+$("sq").innerHTML=Q.map(q=>{const t=q.answers.reduce((a,b)=>a+b.count,0),m=Math.max(...q.answers.map(a=>a.count));
+ return `<div class="panel"><h3>${q.question}</h3><p class="cap">${f(t)} answers</p>${q.answers.map((a,i)=>`<div class="bar${i===0?" top":""}"><span class="lab">${a.label}</span><span class="track"><span class="fill" style="width:${a.count/m*100}%"></span></span><span class="n">${f(a.count)} (${a.count/t<.005?"<1":Math.round(a.count/t*100)}%)</span></div>`).join("")}${q.note?`<p class="qnote">${q.note}</p>`:""}</div>`}).join("");
+</script></body></html>

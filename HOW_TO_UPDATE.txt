@@ -1,0 +1,13 @@
+DOVE DASHBOARD: HOW TO UPDATE
+
+1. Micaella sends the new numbers (and the member report for survey updates) to Claude.
+2. Claude sends back a new data.js file.
+3. Replace data.js in this folder with the new one. Nothing else changes.
+4. Redeploy on Vercel.
+
+Notes
+- Only data.js ever changes. The page works out the rates itself.
+- Two tabs: Performance and Survey.
+- Fonts: the page uses Roc Grotesk if it is installed on the viewer's device, otherwise a clean system font.
+- Recommended: turn on Vercel Password Protection, as this is for Berelo and the client only.
+- Aggregate numbers only. No mobile numbers or personal data are in this folder.
