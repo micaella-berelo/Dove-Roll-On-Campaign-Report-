@@ -2,7 +2,7 @@
 // Rates are worked out by the page. Aggregate numbers only, no personal data.
 window.DASHBOARD_DATA = {
  "campaign": "Dove Female Roll On",
- "lastUpdated": "25 Nov 2026",
+ "lastUpdated": "2 Dec 2026",
  "history": [
   {
    "date": "12 Nov",
@@ -30,22 +30,38 @@ window.DASHBOARD_DATA = {
   },
   {
    "date": "25 Nov",
-   "members": 16581,
+   "members": 16531,
    "issued": 8053,
    "redeemed": 1137
+  },
+  {
+   "date": "2 Dec",
+   "members": 16531,
+   "issued": 8093,
+   "redeemed": 1347
   }
  ],
  "summaries": [
   {
+   "date": "2 Dec",
+   "heading": "Progress since our last report (25 November)",
+   "points": [
+    "Membership is holding steady at 16,531, and issued coupons have grown from 8,053 to 8,093 (+40).",
+    "Redemptions have grown from 1,137 to 1,347 (+210), and the redemption rate is up from 14.1% to 16.6%.",
+    "The issue rate is holding at around half of all members (49.0%)."
+   ],
+   "since": "Since before the second paid media burst, members are up 59%, issued coupons are up 58% and redemptions are up 141%, so redemptions are now well over double. The redemption rate is up from 11% to 16.6%."
+  },
+  {
    "date": "25 Nov",
    "heading": "Progress since our last report (24 November)",
    "points": [
-    "Members have grown from 16,528 to 16,581 (+53) and issued coupons from 8,036 to 8,053 (+17).",
+    "Members have grown from 16,528 to 16,531 (+3) and issued coupons from 8,036 to 8,053 (+17).",
     "Redemptions have grown from 1,097 to 1,137 (+40), and the redemption rate is up to 14.1%.",
-    "The issue rate is holding at around half of all members (48.6%).",
+    "The issue rate is holding at around half of all members (48.7%).",
     "The WhatsApp reminder went out on 23 November and the SMS reminder on 24 November."
    ],
-   "since": "Since before the second paid media burst, members are up 60%, issued coupons are up 57% and redemptions are up 104%, so redemptions have more than doubled. The redemption rate is up from 11% to 14.1%."
+   "since": "Since before the second paid media burst, members are up 59%, issued coupons are up 57% and redemptions are up 104%, so redemptions have more than doubled. The redemption rate is up from 11% to 14.1%."
   },
   {
    "date": "24 Nov",
@@ -178,11 +194,15 @@ window.DASHBOARD_DATA = {
   {
    "date": "24 Nov",
    "count": 4
+  },
+  {
+   "date": "25 Nov",
+   "count": 1
   }
  ],
- "surveyAsOf": "24 Nov 2026",
- "surveyMembers": 16530,
- "surveyResponses": 1049,
+ "surveyAsOf": "2 Dec 2026",
+ "surveyMembers": 16531,
+ "surveyResponses": 1122,
  "survey": [
   {
    "question": "Which deodorant brand do you usually use?",
@@ -190,31 +210,31 @@ window.DASHBOARD_DATA = {
    "answers": [
     {
      "label": "Already a Dove user",
-     "count": 718
+     "count": 772
     },
     {
      "label": "Nivea",
-     "count": 90
+     "count": 95
     },
     {
      "label": "Shower to Shower",
-     "count": 71
+     "count": 77
     },
     {
      "label": "Shield",
-     "count": 69
+     "count": 71
     },
     {
      "label": "Mitchum",
-     "count": 52
+     "count": 53
     },
     {
      "label": "Other",
-     "count": 29
+     "count": 33
     },
     {
      "label": "Playgirl",
-     "count": 14
+     "count": 15
     },
     {
      "label": "New to roll ons",
@@ -228,15 +248,15 @@ window.DASHBOARD_DATA = {
    "answers": [
     {
      "label": "Roll on",
-     "count": 873
+     "count": 936
     },
     {
      "label": "Aerosol",
-     "count": 105
+     "count": 109
     },
     {
      "label": "Stick or cream",
-     "count": 53
+     "count": 59
     },
     {
      "label": "Nothing regularly",
@@ -244,7 +264,7 @@ window.DASHBOARD_DATA = {
     },
     {
      "label": "Homemade/Natural",
-     "count": 5
+     "count": 4
     }
    ]
   },
@@ -254,43 +274,43 @@ window.DASHBOARD_DATA = {
    "answers": [
     {
      "label": "Even Tone",
-     "count": 284
+     "count": 295
     },
     {
      "label": "Original",
-     "count": 271
+     "count": 288
     },
     {
      "label": "Even Tone Sensitive",
-     "count": 131
+     "count": 142
     },
     {
      "label": "Go Fresh (Cucumber & Green Tea)",
-     "count": 107
+     "count": 114
     },
     {
      "label": "Invisible Dry (100 colours)",
-     "count": 92
-    },
-    {
-     "label": "Sensitive",
-     "count": 45
+     "count": 100
     },
     {
      "label": "Beauty Finish",
-     "count": 43
+     "count": 52
+    },
+    {
+     "label": "Sensitive",
+     "count": 47
     },
     {
      "label": "Go Fresh (Grapefruit & Lemongrass)",
-     "count": 23
+     "count": 28
     },
     {
      "label": "Not sure",
-     "count": 21
+     "count": 23
     },
     {
      "label": "Mineral Touch",
-     "count": 19
+     "count": 20
     }
    ]
   },
@@ -300,15 +320,15 @@ window.DASHBOARD_DATA = {
    "answers": [
     {
      "label": "Yes, all day",
-     "count": 912
+     "count": 975
     },
     {
      "label": "Mostly",
-     "count": 104
+     "count": 113
     },
     {
      "label": "Not really",
-     "count": 11
+     "count": 12
     }
    ]
   },
@@ -318,11 +338,11 @@ window.DASHBOARD_DATA = {
    "answers": [
     {
      "label": "Soft and comfortable",
-     "count": 910
+     "count": 973
     },
     {
      "label": "About the same as usual",
-     "count": 82
+     "count": 91
     },
     {
      "label": "A bit sticky",
@@ -340,23 +360,23 @@ window.DASHBOARD_DATA = {
    "answers": [
     {
      "label": "All day odour protection",
-     "count": 647
+     "count": 695
     },
     {
      "label": "Keeps me fresh",
-     "count": 216
+     "count": 228
     },
     {
      "label": "Cares for my skin",
-     "count": 128
+     "count": 139
     },
     {
      "label": "Fragrance",
-     "count": 11
+     "count": 12
     },
     {
      "label": "Good for the environment",
-     "count": 8
+     "count": 7
     },
     {
      "label": "Price",
@@ -370,15 +390,15 @@ window.DASHBOARD_DATA = {
    "answers": [
     {
      "label": "Definitely",
-     "count": 972
+     "count": 1042
     },
     {
      "label": "Maybe",
-     "count": 39
+     "count": 38
     },
     {
      "label": "No",
-     "count": 3
+     "count": 4
     }
    ]
   },
@@ -388,7 +408,7 @@ window.DASHBOARD_DATA = {
    "answers": [
     {
      "label": "Longer lasting protection",
-     "count": 15
+     "count": 14
     },
     {
      "label": "Better price",
@@ -396,7 +416,7 @@ window.DASHBOARD_DATA = {
     },
     {
      "label": "Suitable for sensitive skin",
-     "count": 4
+     "count": 5
     },
     {
      "label": "Even underarms",
