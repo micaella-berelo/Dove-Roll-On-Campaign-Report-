@@ -94,7 +94,7 @@ $("foot").textContent="Berelo | "+D.campaign+" | Confidential";
 document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{
  document.querySelectorAll(".tab").forEach(x=>x.setAttribute("aria-selected",x===b));
  document.querySelectorAll(".view").forEach(v=>v.hidden=v.id!==b.dataset.v)});
-const ch=(a,b)=>(a-b>=0?"+":"")+f(a-b)+" since "+P.date;
+const ch=(a,b)=>a===b?"No change since "+P.date:(a-b>0?"+":"")+f(a-b)+" since "+P.date;
 $("tiles").innerHTML=[
  ["Members",f(L.members),ch(L.members,P.members)],
  ["Coupons issued",f(L.issued),ch(L.issued,P.issued)],
