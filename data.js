@@ -2,7 +2,7 @@
 // Rates are worked out by the page. Aggregate numbers only, no personal data.
 window.DASHBOARD_DATA = {
  "campaign": "Dove Female Roll On",
- "lastUpdated": "2 Dec 2026",
+ "lastUpdated": "8 Dec 2026",
  "history": [
   {
    "date": "12 Nov",
@@ -39,9 +39,25 @@ window.DASHBOARD_DATA = {
    "members": 16531,
    "issued": 8093,
    "redeemed": 1347
+  },
+  {
+   "date": "8 Dec",
+   "members": 16531,
+   "issued": 8093,
+   "redeemed": 1443
   }
  ],
  "summaries": [
+  {
+   "date": "8 Dec",
+   "heading": "Progress since our last report (2 December)",
+   "points": [
+    "Membership is holding steady at 16,531 and issued coupons at 8,093.",
+    "Redemptions have grown from 1,347 to 1,443 (+96), and the redemption rate is up from 16.6% to 17.8%.",
+    "The issue rate is holding at around half of all members (49.0%)."
+   ],
+   "since": "Since before the second paid media burst, members are up 59%, issued coupons are up 58% and redemptions are up 159%, so redemptions are now more than two and a half times higher. The redemption rate is up from 11% to 17.8%."
+  },
   {
    "date": "2 Dec",
    "heading": "Progress since our last report (25 November)",
